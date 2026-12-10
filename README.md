@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,45:15803d,100:4ade80&height=220&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=50&fontColor=f0fdf4&fontAlignY=35&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica%20%C2%B7%20UTP&descSize=18&descAlignY=56&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,45:15803d,100:4ade80&height=220&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=50&fontColor=f0fdf4&fontAlignY=35&desc=Datos%20%C2%B7%20Inteligencia%20Artificial%20%C2%B7%20Python%20%20%7C%20%20Piura,%20Per%C3%BA&descSize=18&descAlignY=56&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=640&lines=Analizo+datos+y+entreno+modelos+con+Python;Construyo+APIs+con+FastAPI+y+Supabase;Galactic+Problem+Solver+%C2%B7+NASA+Space+Apps+2026;Buscando+pr%C3%A1cticas+en+datos+e+IA" />
 
