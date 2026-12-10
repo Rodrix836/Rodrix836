@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d2818,60:14532d,100:22c55e&height=190&section=header&text=Rodrigo%20Bravo&fontSize=50&fontColor=ecfdf5&fontAlign=26&fontAlignY=38&desc=Datos%20%C2%B7%20IA%20%C2%B7%20Python&descSize=18&descAlign=24&descAlignY=60&rotate=-6" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d2818,55:14532d,100:22c55e&height=150&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=42&fontColor=ecfdf5&fontAlignY=42&desc=Datos%20%C2%B7%20Inteligencia%20Artificial%20%C2%B7%20Python&descSize=17&descAlignY=68" width="100%"/>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/"><img src="https://img.shields.io/badge/LinkedIn-14532d?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -11,12 +11,12 @@
 
 ```python
 rodrigo = {
-    "carrera":   "Ingeniería de Sistemas e Informática · UTP (2022 – presente)",
-    "enfoque":   ["análisis de datos", "machine learning", "APIs con Python"],
-    "trabajo":   "Secretario de Rentas e Impuestos · Municipalidad de Talara",
-    "logro":     "Galactic Problem Solver · NASA Space Apps Challenge 2026",
-    "aprendiendo": ["scikit-learn", "IA generativa", "AWS"],
-    "busco":     "prácticas en ciencia de datos, IA o desarrollo de software",
+    "carrera": "Ing. de Sistemas e Informática (UTP)",
+    "enfoque": ["datos", "machine learning", "APIs"],
+    "trabajo": "Municipalidad de Talara",
+    "logro":   "NASA Space Apps 2026",
+    "ahora":   ["scikit-learn", "IA generativa", "AWS"],
+    "busco":   "prácticas en datos, IA o software",
 }
 ```
 
