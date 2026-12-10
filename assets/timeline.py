@@ -65,13 +65,13 @@ def svg(t):
     length = last_y - first_y
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h:.0f}" viewBox="0 0 {W} {h:.0f}" font-family="{FONT}">
 <style>
-  .ev {{ opacity: 0; animation: up .6s ease-out forwards; }}
+  .ev {{ animation: up .6s ease-out both; }}
   @keyframes up {{ from {{ opacity: 0; transform: translateY(8px); }} to {{ opacity: 1; transform: none; }} }}
-  .rail {{ stroke-dasharray: {length:.0f}; stroke-dashoffset: {length:.0f}; animation: draw 1.6s ease-out .1s forwards; }}
-  @keyframes draw {{ to {{ stroke-dashoffset: 0; }} }}
+  .rail {{ stroke-dasharray: {length:.0f}; animation: draw 1.6s ease-out .1s both; }}
+  @keyframes draw {{ from {{ stroke-dashoffset: {length:.0f}; }} to {{ stroke-dashoffset: 0; }} }}
   .pulse {{ transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out 1.8s infinite; }}
   @keyframes pulse {{ from {{ transform: scale(1); opacity: .9; }} to {{ transform: scale(2.6); opacity: 0; }} }}
-  @media (prefers-reduced-motion: reduce) {{ .ev, .rail, .pulse {{ animation: none; opacity: 1; stroke-dashoffset: 0; }} }}
+  @media (prefers-reduced-motion: reduce) {{ .ev, .rail, .pulse {{ animation: none; }} }}
 </style>
 <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="{first_y}" x2="0" y2="{last_y:.0f}"><stop offset="0" stop-color="{t["line0"]}"/><stop offset="1" stop-color="{t["line1"]}"/></linearGradient></defs>
 <line class="rail" x1="{LX}" y1="{first_y}" x2="{LX}" y2="{last_y:.0f}" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
