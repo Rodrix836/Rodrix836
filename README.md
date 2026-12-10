@@ -46,9 +46,8 @@ Combina el histórico climático de **NASA POWER**, un kit de sensores de suelo 
 **Datos e IA**
 
 <img src="https://skillicons.dev/icons?i=sklearn,aws" />
-&nbsp;
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<img height="48" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img height="48" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 
 **Herramientas**
 
