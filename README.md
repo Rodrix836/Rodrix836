@@ -15,18 +15,11 @@
 
 ---
 
-### `> whoami`
+### 🌿 Sobre mí
 
-```python
-rodrigo = {
-    "carrera": "Ing. de Sistemas e Informática (UTP)",
-    "enfoque": ["datos", "machine learning", "APIs"],
-    "trabajo": "Municipalidad de Talara",
-    "logro":   "NASA Space Apps 2026",
-    "ahora":   ["scikit-learn", "IA generativa", "AWS"],
-    "busco":   "prácticas en datos, IA o software",
-}
-```
+Estudio **Ingeniería de Sistemas e Informática** en la UTP y trabajo en la Municipalidad de Talara. Me interesan el **análisis de datos**, el **machine learning** y construir **APIs con Python**. Con mi equipo fuimos reconocidos como *Galactic Problem Solver* en el **NASA Space Apps Challenge 2026**.
+
+Ahora aprendo scikit-learn, IA generativa y AWS, y busco **prácticas en datos, IA o desarrollo de software**.
 
 ---
 
