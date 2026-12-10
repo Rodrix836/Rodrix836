@@ -1,109 +1,105 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d2818,60:14532d,100:22c55e&height=190&section=header&text=Rodrigo%20Bravo&fontSize=50&fontColor=ecfdf5&fontAlign=26&fontAlignY=38&desc=Datos%20%C2%B7%20IA%20%C2%B7%20Python&descSize=18&descAlign=24&descAlignY=60&rotate=-6" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a2b,50:10263f,100:173a5e&height=170&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=46&fontColor=e6edf3&fontAlignY=36&desc=Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica%20%C2%B7%20UTP&descSize=16&descAlignY=58&descAlign=50" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=7CC4E4&center=true&vCenter=true&width=640&lines=An%C3%A1lisis+de+datos+e+Inteligencia+Artificial;APIs+con+Python+y+FastAPI;Redes+neuronales+desde+cero+con+NumPy;NASA+Space+Apps+2026+%C2%B7+Galactic+Problem+Solver" />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Rodrix836-0b1a2b?style=flat-square&logo=github&logoColor=white)](https://github.com/Rodrix836)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/)
-[![Email](https://img.shields.io/badge/Email-Contacto-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigonicolasbravozapata@gmail.com)
-
-</div>
-
----
-
-## Sobre mí
-
-Estudio Ingeniería de Sistemas e Informática en la Universidad Tecnológica del Perú, en Piura. Me interesan el análisis de datos y la inteligencia artificial: desarrollo con **Python** (Pandas, NumPy, FastAPI) y trabajo con bases de datos relacionales y NoSQL. En 2026 completé el plan de aprendizaje **AWS AI Practitioner** y participé en la **NASA Space Apps Challenge**. Busco prácticas en ciencia de datos, IA o desarrollo de software.
-
----
-
-## Proyecto destacado: AgroOrbit Perú
-
-[**AgroOrbit-Peru-Spaceapps**](https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps) ayuda a decidir qué rotación de cultivos conviene en una parcela del Valle del Chira (Piura).
-
-Combina el histórico climático de **NASA POWER**, un kit de sensores de suelo **ESP32** y un motor que compara escenarios de rotación de dos campañas. Si faltan datos, la API no inventa un puntaje: responde qué falta.
-
-- **Mi aporte:** API REST con Python y FastAPI, consumo de datos de NASA POWER e integración con Supabase.
-- **Reconocimiento:** Galactic Problem Solver, NASA Space Apps Challenge 2026 (equipo *No Signal Crew*).
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,supabase,postgres" />
-
----
-
-## Stack
-
-**Lenguajes**
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
-
-**Backend y bases de datos**
-
-<img src="https://skillicons.dev/icons?i=fastapi,spring,postgres,mongodb,supabase" />
-
-**Datos e IA**
-
-<img src="https://skillicons.dev/icons?i=sklearn,aws" />
-<img height="48" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img height="48" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-
-**Herramientas**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
-
----
-
-## Proyectos
-
-| Proyecto | Qué hace | Stack |
-|:--|:--|:--|
-| [**AgroOrbit Perú**](https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps) | Apoyo a decisiones para la rotación de cultivos con datos de NASA POWER y sensores ESP32. NASA Space Apps 2026. | <img src="https://skillicons.dev/icons?i=python,fastapi,supabase" /> |
-| [**Redes neuronales desde cero**](https://github.com/Rodrix836/RedesNeuronales) | Cuadernos de P4H Bionics: normalización, funciones de activación, backpropagation y clasificadores de imágenes con NumPy. | <img src="https://skillicons.dev/icons?i=python" /> |
-| [**ReCiclo**](https://github.com/Rodrix836/Desarrollo-Web-integrado) | Plataforma académica para registrar e intercambiar residuos reciclables, organizada en microservicios con JWT. | <img src="https://skillicons.dev/icons?i=java,spring" /> |
-| [**NeuraDesk AI**](https://github.com/Rodrix836/Help-Desk-IA) | Help Desk web para registrar y dar seguimiento a incidencias internas. | <img src="https://skillicons.dev/icons?i=html,css,js" /> |
-| [**Dashboard de Porter**](https://github.com/Rodrix836/Avance-2-de-tic) | Plantilla interactiva de las Cinco Fuerzas de Porter, sin dependencias. | <img src="https://skillicons.dev/icons?i=html,css,js" /> |
-
-Todos los repositorios: [github.com/Rodrix836](https://github.com/Rodrix836?tab=repositories)
-
----
-
-## Formación complementaria
-
-| Programa | Institución | Fecha |
-|:--|:--|:--|
-| Plan de aprendizaje AWS AI Practitioner (8 cursos) y preparación para el examen AIF-C01 | AWS Training & Certification | Oct. 2026 |
-| Ciberseguridad: introducción, terminales, defensa de la red y gestión de amenazas | Cisco Networking Academy | Abr. – jul. 2026 |
-| Introduction to Neural Networks and Deep Learning | P4H Bionics | Abr. 2026 |
-| Python · Cursor con Python: desarrollo inteligente con IA | Santander Open Academy | Nov. 2025 |
-
----
-
-## Ahora
-
-- **Aprendiendo:** machine learning con scikit-learn, IA generativa y fundamentos de AWS
-- **Practicando:** APIs con FastAPI y modelado de datos en PostgreSQL
-- **Objetivo:** conseguir mis primeras prácticas en ciencia de datos o desarrollo de software
-
----
-
-## Contribuciones
-
-<p align="center">
-<img width="90%" src="https://raw.githubusercontent.com/Rodrix836/Rodrix836/output/github-contribution-grid-snake-dark.svg" />
+<p align="left">
+  <a href="https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/"><img src="https://img.shields.io/badge/LinkedIn-14532d?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:rodrigonicolasbravozapata@gmail.com"><img src="https://img.shields.io/badge/Correo-14532d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Piura,%20Per%C3%BA-14532d?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Buscando%20pr%C3%A1cticas-22c55e?style=for-the-badge&logoColor=white" />
 </p>
 
+### `> whoami`
+
+```python
+rodrigo = {
+    "carrera":   "Ingeniería de Sistemas e Informática · UTP (2022 – presente)",
+    "enfoque":   ["análisis de datos", "machine learning", "APIs con Python"],
+    "trabajo":   "Secretario de Rentas e Impuestos · Municipalidad de Talara",
+    "logro":     "Galactic Problem Solver · NASA Space Apps Challenge 2026",
+    "aprendiendo": ["scikit-learn", "IA generativa", "AWS"],
+    "busco":     "prácticas en ciencia de datos, IA o desarrollo de software",
+}
+```
+
 ---
 
-<div align="center">
+### 🌱 Lo que he construido
 
-**Abierto a prácticas, colaboraciones y nuevos retos.**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛰️ <a href="https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps">AgroOrbit Perú</a></h4>
+      Ayuda a elegir la rotación de cultivos en el Valle del Chira con datos de <b>NASA POWER</b> y sensores <b>ESP32</b>. Hice la API con FastAPI y la integración con Supabase.<br/><br/>
+      <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Galactic%20Problem%20Solver-22c55e?style=flat-square" /><br/>
+      <code>Python</code> <code>FastAPI</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/Rodrix836/RedesNeuronales">Redes neuronales desde cero</a></h4>
+      Ocho cuadernos de P4H Bionics: normalización, funciones de activación, backpropagation y clasificadores de imágenes, todo con NumPy y sin frameworks.<br/><br/>
+      <code>Python</code> <code>NumPy</code> <code>Pandas</code> <code>Colab</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>♻️ <a href="https://github.com/Rodrix836/Desarrollo-Web-integrado">ReCiclo</a></h4>
+      Plataforma académica para registrar e intercambiar residuos reciclables, con microservicios y autenticación JWT.<br/><br/>
+      <code>Java 21</code> <code>Spring Boot</code> <code>JWT</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎧 <a href="https://github.com/Rodrix836/Help-Desk-IA">NeuraDesk AI</a> · 📊 <a href="https://github.com/Rodrix836/Avance-2-de-tic">Porter</a></h4>
+      Un Help Desk web para registrar incidencias y un dashboard interactivo de las Cinco Fuerzas de Porter.<br/><br/>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
 
-Piura, Perú
+---
 
-<img src="https://komarev.com/ghpvc/?username=Rodrix836&color=0b1a2b&style=flat-square&label=Visitas+al+perfil" />
+### 🧰 Con qué trabajo
 
-</div>
+| | |
+|:--|:--|
+| **Lenguajes** | ![Python](https://img.shields.io/badge/Python-0d2818?style=flat-square&logo=python&logoColor=4ade80) ![SQL](https://img.shields.io/badge/SQL-0d2818?style=flat-square&logo=postgresql&logoColor=4ade80) ![Java](https://img.shields.io/badge/Java-0d2818?style=flat-square&logo=openjdk&logoColor=4ade80) ![JavaScript](https://img.shields.io/badge/JavaScript-0d2818?style=flat-square&logo=javascript&logoColor=4ade80) |
+| **Datos e IA** | ![Pandas](https://img.shields.io/badge/Pandas-0d2818?style=flat-square&logo=pandas&logoColor=4ade80) ![NumPy](https://img.shields.io/badge/NumPy-0d2818?style=flat-square&logo=numpy&logoColor=4ade80) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0d2818?style=flat-square&logo=scikitlearn&logoColor=4ade80) ![Colab](https://img.shields.io/badge/Colab-0d2818?style=flat-square&logo=googlecolab&logoColor=4ade80) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-0d2818?style=flat-square&logo=fastapi&logoColor=4ade80) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0d2818?style=flat-square&logo=springboot&logoColor=4ade80) |
+| **Bases de datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d2818?style=flat-square&logo=postgresql&logoColor=4ade80) ![Supabase](https://img.shields.io/badge/Supabase-0d2818?style=flat-square&logo=supabase&logoColor=4ade80) ![MongoDB](https://img.shields.io/badge/MongoDB-0d2818?style=flat-square&logo=mongodb&logoColor=4ade80) ![Oracle](https://img.shields.io/badge/Oracle-0d2818?style=flat-square&logo=oracle&logoColor=4ade80) ![SQL Server](https://img.shields.io/badge/SQL%20Server-0d2818?style=flat-square&logo=microsoftsqlserver&logoColor=4ade80) |
+| **Herramientas** | ![Git](https://img.shields.io/badge/Git-0d2818?style=flat-square&logo=git&logoColor=4ade80) ![GitHub](https://img.shields.io/badge/GitHub-0d2818?style=flat-square&logo=github&logoColor=4ade80) ![AWS](https://img.shields.io/badge/AWS-0d2818?style=flat-square&logo=amazonwebservices&logoColor=4ade80) ![Scrum](https://img.shields.io/badge/Scrum-0d2818?style=flat-square&logo=scrumalliance&logoColor=4ade80) |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a2b,50:10263f,100:173a5e&height=100&section=footer" width="100%"/>
+---
+
+### 📈 Mi ruta
+
+<details open>
+<summary><b>2026</b></summary>
+
+- **Nov.** · NASA Space Apps Challenge: AgroOrbit Perú, reconocido como *Galactic Problem Solver*
+- **Oct.** · Plan de aprendizaje AWS AI Practitioner (8 cursos) y preparación para el examen AIF-C01
+- **Abr. – jul.** · Ciberseguridad en Cisco Networking Academy
+- **Abr.** · Cierre del programa de redes neuronales de P4H Bionics
+
+</details>
+
+<details>
+<summary><b>2025</b></summary>
+
+- **Nov.** · Python y Cursor con IA en Santander Open Academy
+- **Nov.** · Inicio del programa de redes neuronales de P4H Bionics
+- **Ene.** · Empiezo como secretario en el Área de Rentas e Impuestos de la Municipalidad de Talara
+
+</details>
+
+<details>
+<summary><b>2022</b></summary>
+
+- **Ago.** · Ingreso a Ingeniería de Sistemas e Informática en la UTP
+
+</details>
+
+---
+
+### 🟩 Actividad
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rodrix836&bg_color=0d1117&color=4ade80&line=22c55e&point=ecfdf5&area=true&area_color=14532d&hide_border=true&custom_title=Contribuciones%20de%20los%20%C3%BAltimos%2031%20d%C3%ADas" width="100%"/>
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=Rodrix836&color=22c55e&style=flat-square&label=visitas" />
+</p>
