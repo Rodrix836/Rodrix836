@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,45:15803d,100:4ade80&height=220&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=50&fontColor=f0fdf4&fontAlignY=35&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica%20%C2%B7%20UTP&descSize=18&descAlignY=56&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=640&lines=Analizo+datos+y+entreno+modelos+con+Python+%F0%9F%90%8D;Construyo+APIs+con+FastAPI+y+Supabase+%E2%9A%A1;Galactic+Problem+Solver+%C2%B7+NASA+Space+Apps+2026+%F0%9F%9B%B0%EF%B8%8F;Buscando+pr%C3%A1cticas+en+datos+e+IA+%F0%9F%8C%B1" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=640&lines=Analizo+datos+y+entreno+modelos+con+Python;Construyo+APIs+con+FastAPI+y+Supabase;Galactic+Problem+Solver+%C2%B7+NASA+Space+Apps+2026;Buscando+pr%C3%A1cticas+en+datos+e+IA" />
 
 <p>
   <a href="https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-15803d?style=flat-square&logo=linkedin&logoColor=white&labelColor=052e16" /></a>
@@ -15,7 +15,7 @@
 
 ---
 
-### 🌿 Sobre mí
+### Sobre mí
 
 Estudio **Ingeniería de Sistemas e Informática** en la UTP y trabajo en la Municipalidad de Talara. Me interesan el **análisis de datos**, el **machine learning** y construir **APIs con Python**. Con mi equipo fuimos reconocidos como *Galactic Problem Solver* en el **NASA Space Apps Challenge 2026**.
 
@@ -23,30 +23,30 @@ Ahora aprendo scikit-learn, IA generativa y AWS, y busco **prácticas en datos, 
 
 ---
 
-### 🌱 Lo que he construido
+### Lo que he construido
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛰️ <a href="https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps">AgroOrbit Perú</a></h4>
+      <h4><a href="https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps">AgroOrbit Perú</a></h4>
       Ayuda a elegir la rotación de cultivos en el Valle del Chira con datos de <b>NASA POWER</b> y sensores <b>ESP32</b>. Hice la API con FastAPI y la integración con Supabase.<br/><br/>
       <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Galactic%20Problem%20Solver-22c55e?style=flat-square" /><br/>
       <code>Python</code> <code>FastAPI</code> <code>Supabase</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🧠 <a href="https://github.com/Rodrix836/RedesNeuronales">Redes neuronales desde cero</a></h4>
+      <h4><a href="https://github.com/Rodrix836/RedesNeuronales">Redes neuronales desde cero</a></h4>
       Ocho cuadernos de P4H Bionics: normalización, funciones de activación, backpropagation y clasificadores de imágenes, todo con NumPy y sin frameworks.<br/><br/>
       <code>Python</code> <code>NumPy</code> <code>Pandas</code> <code>Colab</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>♻️ <a href="https://github.com/Rodrix836/Desarrollo-Web-integrado">ReCiclo</a></h4>
+      <h4><a href="https://github.com/Rodrix836/Desarrollo-Web-integrado">ReCiclo</a></h4>
       Plataforma académica para registrar e intercambiar residuos reciclables, con microservicios y autenticación JWT.<br/><br/>
       <code>Java 21</code> <code>Spring Boot</code> <code>JWT</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🎧 <a href="https://github.com/Rodrix836/Help-Desk-IA">NeuraDesk AI</a> · 📊 <a href="https://github.com/Rodrix836/Avance-2-de-tic">Porter</a></h4>
+      <h4><a href="https://github.com/Rodrix836/Help-Desk-IA">NeuraDesk AI</a> · <a href="https://github.com/Rodrix836/Avance-2-de-tic">Porter</a></h4>
       Un Help Desk web para registrar incidencias y un dashboard interactivo de las Cinco Fuerzas de Porter.<br/><br/>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
     </td>
@@ -55,7 +55,7 @@ Ahora aprendo scikit-learn, IA generativa y AWS, y busco **prácticas en datos, 
 
 ---
 
-### 🧰 Con qué trabajo
+### Con qué trabajo
 
 | | |
 |:--|:--|
@@ -67,37 +67,16 @@ Ahora aprendo scikit-learn, IA generativa y AWS, y busco **prácticas en datos, 
 
 ---
 
-### 📈 Mi ruta
+### Mi ruta
 
-<details open>
-<summary><b>2026</b></summary>
-
-- **Nov.** · NASA Space Apps Challenge: AgroOrbit Perú, reconocido como *Galactic Problem Solver*
-- **Oct.** · Plan de aprendizaje AWS AI Practitioner (8 cursos) y preparación para el examen AIF-C01
-- **Abr. – jul.** · Ciberseguridad en Cisco Networking Academy
-- **Abr.** · Cierre del programa de redes neuronales de P4H Bionics
-
-</details>
-
-<details>
-<summary><b>2025</b></summary>
-
-- **Nov.** · Python y Cursor con IA en Santander Open Academy
-- **Nov.** · Inicio del programa de redes neuronales de P4H Bionics
-- **Ene.** · Empiezo como secretario en el Área de Rentas e Impuestos de la Municipalidad de Talara
-
-</details>
-
-<details>
-<summary><b>2022</b></summary>
-
-- **Ago.** · Ingreso a Ingeniería de Sistemas e Informática en la UTP
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" width="640" alt="Línea de tiempo: UTP (2022), Municipalidad de Talara y P4H Bionics (2025), Cisco, AWS y NASA Space Apps (2026)">
+</picture>
 
 ---
 
-### 🟩 Actividad
+### Actividad
 
 <img src="https://streak-stats.demolab.com?user=Rodrix836&locale=es&background=0D1117&border=14532D&stroke=14532D&ring=22C55E&fire=4ADE80&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=4ADE80&sideLabels=86EFAC&dates=86EFAC" width="100%"/>
 
