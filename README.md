@@ -1,11 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d2818,55:14532d,100:22c55e&height=150&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=42&fontColor=ecfdf5&fontAlignY=42&desc=Datos%20%C2%B7%20Inteligencia%20Artificial%20%C2%B7%20Python&descSize=17&descAlignY=68" width="100%"/>
+<div align="center">
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/"><img src="https://img.shields.io/badge/LinkedIn-14532d?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rodrigonicolasbravozapata@gmail.com"><img src="https://img.shields.io/badge/Correo-14532d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Piura,%20Per%C3%BA-14532d?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Buscando%20pr%C3%A1cticas-22c55e?style=for-the-badge&logoColor=white" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,45:15803d,100:4ade80&height=220&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=50&fontColor=f0fdf4&fontAlignY=35&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica%20%C2%B7%20UTP&descSize=18&descAlignY=56&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=640&lines=Analizo+datos+y+entreno+modelos+con+Python+%F0%9F%90%8D;Construyo+APIs+con+FastAPI+y+Supabase+%E2%9A%A1;Galactic+Problem+Solver+%C2%B7+NASA+Space+Apps+2026+%F0%9F%9B%B0%EF%B8%8F;Buscando+pr%C3%A1cticas+en+datos+e+IA+%F0%9F%8C%B1" />
+
+<p>
+  <a href="https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-15803d?style=flat-square&logo=linkedin&logoColor=white&labelColor=052e16" /></a>
+  <a href="mailto:rodrigonicolasbravozapata@gmail.com"><img src="https://img.shields.io/badge/Correo-Escr%C3%ADbeme-15803d?style=flat-square&logo=gmail&logoColor=white&labelColor=052e16" /></a>
+  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Piura,%20Per%C3%BA-15803d?style=flat-square&logo=googlemaps&logoColor=white&labelColor=052e16" />
+  <img src="https://img.shields.io/badge/Estado-Buscando%20pr%C3%A1cticas-22c55e?style=flat-square&logo=rocket&logoColor=white&labelColor=052e16" />
 </p>
+
+</div>
+
+---
 
 ### `> whoami`
 
@@ -105,3 +113,5 @@ rodrigo = {
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Rodrix836&color=22c55e&style=flat-square&label=visitas" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4ade80,55:15803d,100:052e16&height=110&section=footer" width="100%"/>
