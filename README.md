@@ -98,7 +98,9 @@ rodrigo = {
 
 ### 🟩 Actividad
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rodrix836&bg_color=0d1117&color=4ade80&line=22c55e&point=ecfdf5&area=true&area_color=14532d&hide_border=true&custom_title=Contribuciones%20de%20los%20%C3%BAltimos%2031%20d%C3%ADas" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=Rodrix836&locale=es&background=0D1117&border=14532D&stroke=14532D&ring=22C55E&fire=4ADE80&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=4ADE80&sideLabels=86EFAC&dates=86EFAC" width="100%"/>
+
+<img src="https://ghchart.rshah.org/22c55e/Rodrix836" width="100%"/>
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Rodrix836&color=22c55e&style=flat-square&label=visitas" />
