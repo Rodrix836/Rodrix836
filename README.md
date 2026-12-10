@@ -17,9 +17,21 @@
 
 ### Sobre mí
 
-Estudio **Ingeniería de Sistemas e Informática** en la UTP y trabajo en la Municipalidad de Talara. Me interesan el **análisis de datos**, el **machine learning** y construir **APIs con Python**. Con mi equipo fuimos reconocidos como *Galactic Problem Solver* en el **NASA Space Apps Challenge 2026**.
+<h3 align="center">Convierto datos en decisiones que se pueden usar.</h3>
 
-Ahora aprendo scikit-learn, IA generativa y AWS, y busco **prácticas en datos, IA o desarrollo de software**.
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><h3>NASA</h3><sub><b>Galactic Problem Solver</b><br/>Space Apps Challenge 2026</sub></td>
+    <td align="center" width="33%"><h3>0 frameworks</h3><sub><b>Redes neuronales desde cero</b><br/>backpropagation a mano con NumPy</sub></td>
+    <td align="center" width="33%"><h3>Sector público</h3><sub><b>Rentas e Impuestos</b><br/>Municipalidad de Talara, desde 2025</sub></td>
+  </tr>
+</table>
+
+Llevé datos satelitales de la NASA y sensores ESP32 instalados en campo a una API que ayuda a los agricultores del Valle del Chira a decidir qué sembrar. Ese proyecto, **AgroOrbit Perú**, fue reconocido en el NASA Space Apps Challenge.
+
+Antes de usar un framework quise entender cómo aprende una red, así que la programé entera con NumPy: de la propagación hacia adelante al descenso de gradiente. Todo eso mientras trabajo en la Municipalidad de Talara y termino Ingeniería de Sistemas en la UTP.
+
+**Busco prácticas donde los datos importen:** ciencia de datos, IA o backend con Python.
 
 ---
 
