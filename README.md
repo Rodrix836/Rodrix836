@@ -1,82 +1,110 @@
-# Rodrigo Bravo Zapata
+<div align="center">
 
-**Estudiante de Ingeniería de Sistemas e Informática · Análisis de Datos e Inteligencia Artificial**<br>
-Universidad Tecnológica del Perú (UTP) · Piura, Perú
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a2b,50:10263f,100:173a5e&height=170&section=header&text=Rodrigo%20Bravo%20Zapata&fontSize=46&fontColor=e6edf3&fontAlignY=36&desc=Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica%20%C2%B7%20UTP&descSize=16&descAlignY=58&descAlign=50" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Bravo%20Zapata-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/)
-[![Email](https://img.shields.io/badge/Email-rodrigonicolasbravozapata%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rodrigonicolasbravozapata@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=7CC4E4&center=true&vCenter=true&width=640&lines=An%C3%A1lisis+de+datos+e+Inteligencia+Artificial;APIs+con+Python+y+FastAPI;Redes+neuronales+desde+cero+con+NumPy;NASA+Space+Apps+2026+%C2%B7+Galactic+Problem+Solver" />
 
-Desarrollo con **Python** (Pandas, NumPy, FastAPI) y trabajo con bases de datos relacionales y NoSQL. Me interesan la ciencia de datos, el machine learning y el desarrollo de APIs. Busco **prácticas** en ciencia de datos, IA o desarrollo de software.
+<br/>
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-Rodrix836-0b1a2b?style=flat-square&logo=github&logoColor=white)](https://github.com/Rodrix836)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/)
+[![Email](https://img.shields.io/badge/Email-Contacto-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigonicolasbravozapata@gmail.com)
 
-## Proyectos destacados
-
-### 🛰️ [AgroOrbit Perú](https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps) · NASA Space Apps Challenge 2026
-Prototipo de apoyo a decisiones para la rotación de cultivos en el Valle del Chira (Piura). Combina el histórico climático de **NASA POWER**, sensores de suelo **ESP32** y un motor que compara escenarios de rotación.
-- **Mi aporte:** API REST con Python/FastAPI, consumo de datos de NASA POWER e integración con Supabase.
-- **Reconocimiento:** Galactic Problem Solver (equipo *No Signal Crew*).
-- **Tecnologías:** Python · FastAPI · Supabase (PostgreSQL) · TypeScript · ESP32
-
-### ♻️ [ReCiclo](https://github.com/Rodrix836/Desarrollo-Web-integrado) · Desarrollo Web Integrado (UTP)
-Plataforma académica para registrar residuos reciclables e intercambiarlos, organizada en microservicios.
-- **Tecnologías:** Java 21 · Spring Boot 3.5 · JPA · JWT / OAuth2
-
-### 🎧 [NeuraDesk AI](https://github.com/Rodrix836/Help-Desk-IA) · Help Desk
-Aplicación web para registrar y dar seguimiento a incidencias internas en una empresa ficticia de IA.
-- **Tecnologías:** HTML · CSS · JavaScript
-
-### 📊 [Dashboard de las Cinco Fuerzas de Porter](https://github.com/Rodrix836/Avance-2-de-tic)
-Plantilla interactiva y reutilizable de análisis competitivo, sin dependencias y adaptable a móvil.
-- **Tecnologías:** HTML · CSS · JavaScript
+</div>
 
 ---
 
-## Tecnologías
+## Sobre mí
 
-**Lenguajes:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+Estudio Ingeniería de Sistemas e Informática en la Universidad Tecnológica del Perú, en Piura. Me interesan el análisis de datos y la inteligencia artificial: desarrollo con **Python** (Pandas, NumPy, FastAPI) y trabajo con bases de datos relacionales y NoSQL. En 2026 completé el plan de aprendizaje **AWS AI Practitioner** y participé en la **NASA Space Apps Challenge**. Busco prácticas en ciencia de datos, IA o desarrollo de software.
 
-**Datos e IA:**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+---
 
-**Backend y bases de datos:**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+## Proyecto destacado: AgroOrbit Perú
 
-**Herramientas:**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat)
+[**AgroOrbit-Peru-Spaceapps**](https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps) ayuda a decidir qué rotación de cultivos conviene en una parcela del Valle del Chira (Piura).
+
+Combina el histórico climático de **NASA POWER**, un kit de sensores de suelo **ESP32** y un motor que compara escenarios de rotación de dos campañas. Si faltan datos, la API no inventa un puntaje: responde qué falta.
+
+- **Mi aporte:** API REST con Python y FastAPI, consumo de datos de NASA POWER e integración con Supabase.
+- **Reconocimiento:** Galactic Problem Solver, NASA Space Apps Challenge 2026 (equipo *No Signal Crew*).
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,supabase,postgres" />
+
+---
+
+## Stack
+
+**Lenguajes**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+
+**Backend y bases de datos**
+
+<img src="https://skillicons.dev/icons?i=fastapi,spring,postgres,mongodb,supabase" />
+
+**Datos e IA**
+
+<img src="https://skillicons.dev/icons?i=sklearn,aws" />
+&nbsp;
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Herramientas**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
+
+---
+
+## Proyectos
+
+| Proyecto | Qué hace | Stack |
+|:--|:--|:--|
+| [**AgroOrbit Perú**](https://github.com/Rodrix836/AgroOrbit-Peru-Spaceapps) | Apoyo a decisiones para la rotación de cultivos con datos de NASA POWER y sensores ESP32. NASA Space Apps 2026. | <img src="https://skillicons.dev/icons?i=python,fastapi,supabase" /> |
+| [**Redes neuronales desde cero**](https://github.com/Rodrix836/RedesNeuronales) | Cuadernos de P4H Bionics: normalización, funciones de activación, backpropagation y clasificadores de imágenes con NumPy. | <img src="https://skillicons.dev/icons?i=python" /> |
+| [**ReCiclo**](https://github.com/Rodrix836/Desarrollo-Web-integrado) | Plataforma académica para registrar e intercambiar residuos reciclables, organizada en microservicios con JWT. | <img src="https://skillicons.dev/icons?i=java,spring" /> |
+| [**NeuraDesk AI**](https://github.com/Rodrix836/Help-Desk-IA) | Help Desk web para registrar y dar seguimiento a incidencias internas. | <img src="https://skillicons.dev/icons?i=html,css,js" /> |
+| [**Dashboard de Porter**](https://github.com/Rodrix836/Avance-2-de-tic) | Plantilla interactiva de las Cinco Fuerzas de Porter, sin dependencias. | <img src="https://skillicons.dev/icons?i=html,css,js" /> |
+
+Todos los repositorios: [github.com/Rodrix836](https://github.com/Rodrix836?tab=repositories)
 
 ---
 
 ## Formación complementaria
 
 | Programa | Institución | Fecha |
-|---|---|---|
+|:--|:--|:--|
 | Plan de aprendizaje AWS AI Practitioner (8 cursos) y preparación para el examen AIF-C01 | AWS Training & Certification | Oct. 2026 |
-| Ciberseguridad: introducción, seguridad de terminales, defensa de la red y gestión de amenazas | Cisco Networking Academy | Abr. – jul. 2026 |
+| Ciberseguridad: introducción, terminales, defensa de la red y gestión de amenazas | Cisco Networking Academy | Abr. – jul. 2026 |
 | Introduction to Neural Networks and Deep Learning | P4H Bionics | Abr. 2026 |
 | Python · Cursor con Python: desarrollo inteligente con IA | Santander Open Academy | Nov. 2025 |
 
 ---
 
-## Experiencia
+## Ahora
 
-**Secretario, Área de Rentas e Impuestos** · Municipalidad de Talara · Ene. 2025 – presente<br>
-Organizo y digitalizo la documentación tributaria y las bases de datos internas del área.
+- **Aprendiendo:** machine learning con scikit-learn, IA generativa y fundamentos de AWS
+- **Practicando:** APIs con FastAPI y modelado de datos en PostgreSQL
+- **Objetivo:** conseguir mis primeras prácticas en ciencia de datos o desarrollo de software
+
+---
+
+## Contribuciones
+
+<p align="center">
+<img width="90%" src="https://raw.githubusercontent.com/Rodrix836/Rodrix836/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+---
+
+<div align="center">
+
+**Abierto a prácticas, colaboraciones y nuevos retos.**
+
+Piura, Perú
+
+<img src="https://komarev.com/ghpvc/?username=Rodrix836&color=0b1a2b&style=flat-square&label=Visitas+al+perfil" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a2b,50:10263f,100:173a5e&height=100&section=footer" width="100%"/>
