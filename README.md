@@ -1,6 +1,6 @@
 # Rodrigo Bravo Zapata
 
-**Estudiante de Ingeniería de Sistemas e Informática · Análisis de Datos e Inteligencia Artificial**
+**Estudiante de Ingeniería de Sistemas e Informática · Análisis de Datos e Inteligencia Artificial**<br>
 Universidad Tecnológica del Perú (UTP) · Piura, Perú
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Bravo%20Zapata-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-nicolas-santiago-bravo-zapata-885990385/)
@@ -78,5 +78,5 @@ Plantilla interactiva y reutilizable de análisis competitivo, sin dependencias 
 
 ## Experiencia
 
-**Secretario, Área de Rentas e Impuestos** · Municipalidad de Talara · Ene. 2025 – presente
+**Secretario, Área de Rentas e Impuestos** · Municipalidad de Talara · Ene. 2025 – presente<br>
 Organizo y digitalizo la documentación tributaria y las bases de datos internas del área.
